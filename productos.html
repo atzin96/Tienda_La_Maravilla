@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<!-- Indica al navegador que se utilizará HTML5 -->
+
+<html lang="es">
+<!-- Página en español -->
+
+<head>
+
+    <!-- Permite mostrar caracteres especiales -->
+    <meta charset="UTF-8">
+
+    <!-- Título mostrado en la pestaña -->
+    <title>Todos los Productos - Regalos La Maravilla</title>
+
+    <!-- Archivo CSS que dará formato a la página -->
+    <link rel="stylesheet" href="Diseño_tienda.css">
+
+</head>
+
+<body>
+    <!-- =====================================
+     TICKET DE COMPRA
+===================================== -->
+
+<div id="ticketModal" class="ticket-modal">
+
+    <div class="ticket">
+
+        <!-- Título -->
+        <h2>🧾 Ticket de Compra</h2>
+
+        <!-- Aquí se mostrarán los productos -->
+        <div id="ticketProductos"></div>
+
+        <hr>
+
+        <!-- Cantidad de artículos -->
+        <p>
+            <strong>Artículos:</strong>
+            <span id="ticketCantidad"></span>
+        </p>
+
+        <!-- Total -->
+        <p>
+            <strong>Total Pagado:</strong>
+            $<span id="ticketTotal"></span>
+        </p>
+
+        <hr>
+
+        <!-- Datos del cliente -->
+        <p>
+            <strong>Cliente:</strong>
+            <span id="ticketCliente"></span>
+        </p>
+
+        <p>
+            <strong>Dirección:</strong>
+            <span id="ticketDireccion"></span>
+        </p>
+
+        <p>
+            <strong>Teléfono:</strong>
+            <span id="ticketTelefono"></span>
+        </p>
+
+        <p>
+            <strong>Método de Pago:</strong>
+            <span id="ticketMetodo"></span>
+        </p>
+
+        <!-- Botón para cerrar ticket -->
+        <button id="aceptarTicket">
+
+            Finalizar compra
+
+        </button>
+
+    </div>
+
+</div>
+<!-- CABECERA DE LA TIENDA -->
+
+<header>
+
+    <div class="logo-titulo">
+
+        <!-- Logo -->
+        <img src="img/Logo_Tienda.png"
+             alt="Logo de la tienda">
+
+        <!-- Nombre -->
+        <h1>Regalos La Maravilla</h1>
+
+    </div>
+
+    <!-- Eslogan -->
+    <p class="introduccion">
+
+        La mejor tienda de regalos en CDMX
+
+    </p>
+
+</header>
+<!-- MENÚ PRINCIPAL -->
+
+<nav>
+
+    <ul class="menu">
+
+        <li>
+            <a href="Tienda_regalos.html">
+                Inicio
+            </a>
+        </li>
+
+        <li>
+            <a href="Tienda_regalos.html#productos-ofertas">
+                Ofertas especiales
+            </a>
+        </li>
+
+        <li>
+
+            <a href="#">
+                Más opciones ▼
+            </a>
+
+            <ul class="submenu">
+
+                <li>
+                    <a href="Tienda_regalos.html#novedades">
+                        Novedades
+                    </a>
+                </li>
+
+                <li>
+                    <a href="Tienda_regalos.html#nosotros-footer">
+                        Nosotros
+                    </a>
+                </li>
+
+            </ul>
+
+        </li>
+
+    </ul>
+
+</nav>
+<!-- BOTÓN PARA ABRIR EL CARRITO -->
+
+<div class="contenedor-carrito-btn">
+
+    <button
+        onclick="abrirCarrito()"
+        class="btn-carrito">
+
+        🛒 Ver Carrito
+
+    </button>
+
+</div>
+<!-- SECCIÓN DE PRODUCTOS -->
+
+<section id="todos-productos">
+
+    <h2>Todos los productos</h2>
+
+    <!-- Mensaje de envío -->
+    <p class="mensaje-envio">
+
+        🚚 Entrega a domicilio en CDMX.
+        Envío gratuito en compras
+        superiores a $1,000.
+
+    </p>
+
+    <div class="productos-grid">
+<!-- =====================================
+     PRODUCTO 1
+===================================== -->
+<div class="producto">
+
+    <img src="img/stitch.jpg"
+         alt="Peluche Stitch"
+         class="img-producto">
+
+    <h3>Peluche Stitch</h3>
+
+    <p>$280</p>
+
+    <button onclick="agregarCarrito('Peluche Stitch',280)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 2
+===================================== -->
+<div class="producto">
+
+    <img src="img/osito.png"
+         alt="Peluche osito"
+         class="img-producto">
+
+    <h3>Osito de peluche </h3>
+
+    <p>$200</p>
+
+    <button onclick="agregarCarrito('Peluche osito',200)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 3
+===================================== -->
+<div class="producto">
+
+    <img src="img/capibara.png"
+         alt="Peluche Capibara"
+         class="img-producto">
+
+    <h3>Peluche capibara</h3>
+
+    <p>$300</p>
+
+    <button onclick="agregarCarrito('Peluche Cap',300)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 4
+===================================== -->
+<div class="producto">
+
+    <img src="img/kitti.png"
+         alt="Peluche kitty"
+         class="img-producto">
+
+    <h3>Peluche Kitty</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Peluche Kitty',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 5
+===================================== -->
+<div class="producto">
+
+    <img src="img/tazas.jpg"
+         alt="Taza Personalizada"
+         class="img-producto">
+
+    <h3>Taza Personalizada</h3>
+
+    <p>Desde $120</p>
+
+    <a href="TazaPersonal.html">
+
+        <button>
+            Ver diseños
+        </button>
+
+    </a>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 6
+===================================== -->
+<div class="producto">
+
+    <img src="img/audifonos1.png"
+         alt="Audífonos Bluetooth"
+         class="img-producto">
+
+    <h3>Audífonos Bluetooth</h3>
+
+    <!-- Precio original -->
+    <p class="precio-original">
+        $100
+    </p>
+
+    <!-- Precio en oferta -->
+    <p class="precio-oferta">
+         Oferta: $80
+    </p>
+
+    <button onclick="agregarCarrito('Audífonos Bluetooth',80)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 7
+===================================== -->
+<div class="producto">
+
+    <img src="img/audifonos2.png"
+         alt="Audífonos Bluetooth"
+         class="img-producto">
+
+    <h3>Audífonos Bluetooth</h3>
+
+    <p>$200</p>
+
+    <button onclick="agregarCarrito('Audífonos Bluetooth',200)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 8
+===================================== -->
+<div class="producto">
+
+    <img src="img/audifonos3.png"
+         alt="Audífonos Bluetooth"
+         class="img-producto">
+
+    <h3>Audífonos Bluetooth</h3>
+
+    <p>$280</p>
+
+    <button onclick="agregarCarrito('Audífonos Bluetooth',280)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 9
+===================================== -->
+<div class="producto">
+
+    <img src="img/audifonos4.png"
+         alt="Audífonos Bluetooth"
+         class="img-producto">
+
+    <h3>Audífonos Bluetooth</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Audífonos Bluetooth',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+
+<!-- =====================================
+     PRODUCTO 10
+===================================== -->
+<div class="producto">
+
+    <img src="img/bocina2.png"
+         alt="Bocina Inalámbrica"
+         class="img-producto">
+
+    <h3>Bocina Inalámbrica</h3>
+
+    <p>$150</p>
+
+    <button onclick="agregarCarrito('Bocina Inalámbrica',150)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 11
+===================================== -->
+<div class="producto">
+
+    <img src="img/bocina.jpg"
+         alt="Bocina Inalámbrica"
+         class="img-producto">
+
+    <h3>Bocina Inalámbrica</h3>
+
+    <p>$230</p>
+
+    <button onclick="agregarCarrito('Bocina Inalámbrica',230)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 12
+===================================== -->
+<div class="producto">
+
+    <img src="img/bocina3.png"
+         alt="Bocina Inalámbrica"
+         class="img-producto">
+
+    <h3>Bocina Inalámbrica</h3>
+
+    <p>$285</p>
+
+    <button onclick="agregarCarrito('Bocina Inalámbrica',285)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 13
+===================================== -->
+<div class="producto">
+
+    <img src="img/bocina4.png"
+         alt="Bocina Inalámbrica"
+         class="img-producto">
+
+    <h3>Bocina Inalámbrica</h3>
+
+    <p>$500</p>
+
+    <button onclick="agregarCarrito('Bocina Inalámbrica',500)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 14
+===================================== -->
+<div class="producto">
+
+    <img src="img/kit_fiesta.jpg"
+         alt="Kit de Fiesta"
+         class="img-producto">
+
+    <h3>Kit de Fiesta</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Kit Fiesta',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 15
+===================================== -->
+<div class="producto">
+
+    <img src="img/kit_infantil1.png"
+         alt="Kit Fiesta Infantil Bob E"
+         class="img-producto">
+
+    <h3>Kit Fiesta Infantil Bob E</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Kit Fiesta Infantil Bob ',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 16
+===================================== -->
+<div class="producto">
+
+    <img src="img/kit_infantil2.png"
+         alt="Kit Fiesta Infantil Spiderman"
+         class="img-producto">
+
+    <h3>Kit Fiesta Infantil spiderman</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Kit Fiesta Infantil spider',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+<!-- =====================================
+     PRODUCTO 17
+===================================== -->
+<div class="producto">
+
+    <img src="img/kit_infantil3.png"
+         alt="Kit Fiesta Infantil frozen"
+         class="img-producto">
+
+    <h3>Kit Fiesta Infantil frozen</h3>
+
+    <p>$350</p>
+
+    <button onclick="agregarCarrito('Kit Fiesta Infantil froz',350)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 18
+===================================== -->
+<div class="producto">
+
+    <img src="img/velas.jpg"
+         alt="Velas Aromáticas"
+         class="img-producto">
+
+    <h3>Velas Aromáticas 3pzas.</h3>
+
+    <p>$150</p>
+
+    <button onclick="agregarCarrito('Velas Aromáticas',90)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 19
+===================================== -->
+<div class="producto">
+
+    <img src="img/Marco.jpg"
+         alt="Marco Decorativo"
+         class="img-producto">
+
+    <h3>Marco Decorativo</h3>
+
+    <p>$180</p>
+
+    <button onclick="agregarCarrito('Marco Decorativo',180)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 20
+===================================== -->
+<div class="producto">
+
+    <img src="img/llaveros.jpeg"
+         alt="Llaveros"
+         class="img-producto">
+
+    <h3>Llaveros</h3>
+
+    <p>$50</p>
+
+    <button onclick="agregarCarrito('Llaveros',50)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 21
+===================================== -->
+<div class="producto">
+
+    <img src="img/termos.jpg"
+         alt="Termo"
+         class="img-producto">
+
+    <h3>Termo</h3>
+
+    <p>$220</p>
+
+    <button onclick="agregarCarrito('Termo Personalizado',220)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 22
+===================================== -->
+<div class="producto">
+
+    <img src="img/flores.jpg"
+         alt="Ramo Artificial"
+         class="img-producto">
+
+    <h3>Ramo Artificial</h3>
+
+    <p>$400</p>
+
+    <button onclick="agregarCarrito('Ramo Artificial',400)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 23
+===================================== -->
+<div class="producto">
+
+    <img src="img/figuras.jpeg"
+         alt="Figura Decorativa"
+         class="img-producto">
+
+    <h3>Figura Decorativa</h3>
+
+    <p>$170</p>
+
+    <button onclick="agregarCarrito('Figura Decorativa',170)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+          PRODUCTO 24
+===================================== -->
+<div class="producto">
+
+    <img src="img/cajas.jpeg"
+         alt="Caja de Regalo"
+         class="img-producto">
+
+    <h3>Caja de Regalo</h3>
+
+    <p>$80</p>
+
+    <button onclick="agregarCarrito('Caja de Regalo',80)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 25
+===================================== -->
+<div class="producto">
+
+    <img src="img/marcos.jpg"
+         alt="Portarretrato Elegante"
+         class="img-producto">
+
+    <h3>Portarretrato Elegante</h3>
+
+    <p>$260</p>
+
+    <button onclick="agregarCarrito('Portarretrato Elegante',260)">
+        Agregar al carrito
+    </button>
+
+</div>
+
+<!-- =====================================
+     PRODUCTO 26
+===================================== -->
+<div class="producto">
+
+    <img src="img/chocolate16.png"
+         alt="Chocolate 16pzas"
+         class="img-producto">
+
+    <h3>Chocolate 16pzas</h3>
+
+    <p>$150</p>
+
+    <button onclick="agregarCarrito('Chocolate Artesanal',150)">
+        Agregar al carrito
+    </button>
+
+</div> 
+<!-- =====================================
+     PRODUCTO 27
+===================================== -->
+<div class="producto">
+
+    <img src="img/chocolate24.png"
+         alt="Chocolate 24pzas"
+         class="img-producto">
+
+    <h3>Chocolate 24pzas</h3>
+
+    <p>$260</p>
+
+    <button onclick="agregarCarrito('Chocolate Artesanal',260)">
+        Agregar al carrito
+    </button>
+
+</div> 
+   </div>
+</section>
+<!-- PIE DE PÁGINA -->
+
+<footer>
+
+    <p>
+        &copy; 2026 Regalos La Maravilla -
+        Todos los derechos reservados
+    </p>
+
+    <p>
+        Ubicación: Calle Canela número 32,
+        colonia Iztapalapa,
+        Ciudad de México
+    </p>
+
+    <p>
+        Tel: (55) 23-82-08-40
+        |
+        WhatsApp: +52 55 1234 5678
+    </p>
+
+    <p>
+
+        Email:
+
+        <a href="mailto:regalos.maravilla@hotmail.com">
+
+            regalos.maravilla@hotmail.com
+
+        </a>
+
+    </p>
+
+</footer>
+<!-- =====================================
+     CARRITO DE COMPRAS
+===================================== -->
+
+<div id="modalCarrito" class="modal">
+
+    <div class="modal-contenido">
+
+        <h2>🛒 Carrito de Compras</h2>
+
+        <ul id="lista-carrito"></ul>
+
+        <h3>
+
+            Total: $
+
+            <span id="total">0</span>
+
+        </h3>
+
+        <div class="info-envio">
+
+            <p>
+
+                🚚 Envío gratis en compras
+                mayores a $1,000
+
+            </p>
+
+        </div>
+
+        <div class="botones-carrito">
+
+            <button onclick="pagar()">
+
+                💳 Proceder al pago
+
+            </button>
+
+            <button onclick="vaciarCarrito()">
+
+                🗑 Vaciar carrito
+
+            </button>
+
+            <button onclick="cerrarCarrito()">
+
+                ↩ Seguir comprando
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- =====================================
+     FORMULARIO DE PAGO
+===================================== -->
+
+<div id="modalPago" class="modal">
+
+    <div class="modal-contenido">
+
+        <h2>🚚 Datos del envío</h2>
+
+        <label>Nombre completo</label>
+
+        <input
+            type="text"
+            id="nombreCliente"
+            placeholder="Ej. Juan Pérez">
+
+        <br><br>
+
+        <label>Dirección</label>
+
+        <textarea
+            id="direccionCliente"
+            rows="4"
+            placeholder="Calle, número, colonia, referencias"></textarea>
+
+        <br><br>
+
+        <label>Teléfono</label>
+
+        <input
+            type="tel"
+            id="telefonoCliente"
+            maxlength="10"
+            placeholder="5512345678">
+
+        <br><br>
+
+        <h3>💰 Método de Pago</h3>
+
+        <label>
+
+            <input
+                type="radio"
+                name="metodoPago"
+                value="Tarjeta"
+                checked>
+
+            Tarjeta
+
+        </label>
+
+        <br>
+
+        <label>
+
+            <input
+                type="radio"
+                name="metodoPago"
+                value="Efectivo">
+
+            Efectivo contra entrega
+
+        </label>
+
+        <br><br>
+
+        <div id="datosTarjeta">
+
+            <input
+                type="text"
+                id="numeroTarjeta"
+                maxlength="16"
+                placeholder="1234567890123456">
+
+            <br><br>
+
+            <input
+                type="text"
+                id="titularTarjeta"
+                placeholder="Nombre del titular">
+
+        </div>
+
+        <br>
+
+        <button onclick="confirmarPago()">
+
+            ✅ Confirmar compra
+
+        </button>
+
+        <button onclick="cerrarPago()">
+
+            ❌ Cancelar
+
+        </button>
+
+    </div>
+
+</div>
+<!-- ARCHIVO JAVASCRIPT DEL CARRITO -->
+
+<script src="carrito.js"></script>
+
+</body>
+
+</html>
